@@ -1,5 +1,5 @@
 <p align="center">
-  CS undergrad at BIT Mesra. I build backend and cloud-native tools in Go.
+  CS undergrad at BIT Mesra. I build backend and cloud-native tools in Go, and contribute to open-source distributed systems.
 </p>
 
 <p align="center">
